@@ -1,0 +1,36 @@
+{
+  "model_version": "v7-stable-baseline-plus-lineup-visualization",
+  "feature_mode": "base_player_state",
+  "official_known_for_training": 7,
+  "context_retest_threshold": 15,
+  "opponent_context_collected_matches": 36,
+  "opponent_context_used_in_model": false,
+  "evaluated_matches": 11,
+  "evaluated_official_matches": 7,
+  "mean_hits_xi_all": 6.818181818181818,
+  "mean_hits_xi_official": 7.857142857142857,
+  "mean_accuracy_xi_official": 0.7142857142857144,
+  "mean_brier_model_official": 0.16997942511112213,
+  "ensemble_weights": {
+    "model": 0.4,
+    "continuity": 0.6
+  },
+  "next_match": {
+    "date": "2026-10-17",
+    "opponent": "Valencia CF",
+    "predicted_xi": [
+      "Robert Navarro",
+      "Unai Simón",
+      "Iñaki Williams",
+      "Yuri Berchiche",
+      "Iñigo Ruiz de Galarreta",
+      "Aitor Paredes",
+      "Yeray Álvarez",
+      "Jesús Areso",
+      "Beñat Gerenabarrena",
+      "Álex Berenguer",
+      "Peio Canales"
+    ]
+  },
+  "warning": "Muestra pequeña. El score final es un ranking, no una probabilidad calibrada. El contexto del rival se recopila pero no se activa hasta revalidarlo con más partidos oficiales."
+}

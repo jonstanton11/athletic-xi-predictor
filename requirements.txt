@@ -1,0 +1,11 @@
+pandas>=2.2
+requests>=2.32
+beautifulsoup4>=4.12
+python-dateutil>=2.9
+rapidfuzz>=3.9
+tqdm>=4.66
+playwright>=1.48
+
+scikit-learn>=1.5,<2
+
+matplotlib>=3.9
